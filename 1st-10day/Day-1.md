@@ -24,3 +24,4 @@ His teacher helps him.
 He is improving fast.
 Big Band 7+ Sentence (combined):
 Rahul, a diligent student determined to acquire advanced English skills, studies every day under the guidance of his teacher, who fosters his confidence and has had a profound impact on his comprehensive growth.
+<img width="872" height="260" alt="image" src="https://github.com/user-attachments/assets/df62768f-a5ba-4757-8c59-bbc1b0283a4d" />
